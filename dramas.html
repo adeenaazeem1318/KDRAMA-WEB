@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>K-Drama World | Dramas</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+
+        <a class="navbar-brand fw-bold" href="index.html">
+            K-DRAMA WORLD
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="dramas.html">Dramas</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Heading -->
+<section class="text-center py-5">
+    <div class="container">
+
+        <h1 class="fw-bold">Explore K-Dramas</h1>
+
+        <p class="text-light">
+            Find your favorite Korean dramas in one place!
+        </p>
+
+    </div>
+</section>
+
+<!-- Search Bar -->
+<section class="container mb-5">
+    <div class="row justify-content-center">
+
+        <div class="col-md-7">
+
+            <input type="text"
+                class="form-control"
+                placeholder="Search your favorite K-Drama...">
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Drama Cards -->
+<section class="container mb-5">
+
+    <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card drama-card h-100">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLrgkCSuV7I2FxBnCBMevpcPMe250cqqthRGQpsVrAtA&s=10"
+                    class="card-img-top" alt="Crash Landing on You">
+
+                <div class="card-body">
+                    <h5 class="card-title">Crash Landing on You</h5>
+                    <p class="card-text">Genre: Romance, Comedy</p>
+                    <p class="card-text">A beautiful love story between two people from different worlds.</p>
+                    <span class="badge bg-danger">⭐ 9.0/10</span>
+                    <button class="btn btn-primary"
+                     data-bs-toggle="modal"
+                     data-bs-target="#dramaModal">
+                     View Details
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card drama-card h-100">
+
+                <img src="https://i0.wp.com/ladygeeksmedia.com/wp-content/uploads/2024/01/BP-5.jpg?ssl=1"
+                    class="card-img-top" alt="Business Proposal">
+
+                <div class="card-body">
+                    <h5 class="card-title">Business Proposal</h5>
+                    <p class="card-text">Genre: Romance, Comedy</p>
+                    <p class="card-text">A funny romantic story full of unexpected surprises.</p>
+                    <span class="badge bg-danger">⭐ 8.5/10</span>
+                    <button class="btn btn-primary"
+                     data-bs-toggle="modal"
+                     data-bs-target="#dramaModal">
+                       View Details
+                     </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card drama-card h-100">
+
+                <img src="https://m.media-amazon.com/images/S/pv-target-images/82dac27299c663f224f97ca5cb60eeb8b0cdb3aa0982eaddaa2d19aad0d26b9b.jpg"
+                    class="card-img-top" alt="True Beauty">
+
+                <div class="card-body">
+                    <h5 class="card-title">True Beauty</h5>
+                    <p class="card-text">Genre: Romance, School</p>
+                    <p class="card-text">A heartwarming story about friendship and confidence.</p>
+                    <span class="badge bg-danger">⭐ 8.7/10</span>
+                    <button class="btn btn-primary"
+                     data-bs-toggle="modal"
+                     data-bs-target="#dramaModal">
+                     View Details
+                     </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card drama-card h-100">
+
+                <img src="https://res.cloudinary.com/jerrick/image/upload/v1726125935/66e2976f82eb75001e975e8d.jpg"
+                    class="card-img-top" alt="Queen of Tears">
+
+                <div class="card-body">
+                    <h5 class="card-title">Queen of Tears</h5>
+                    <p class="card-text">Genre: Romance, Drama</p>
+                    <p class="card-text">An emotional journey of love, family and relationships.</p>
+                    <span class="badge bg-danger">⭐ 9.0/10</span>
+                    <button class="btn btn-primary"
+                     data-bs-toggle="modal"
+                     data-bs-target="#dramaModal">
+                     View Details
+                     </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card drama-card h-100">
+
+                <img src="https://upload.wikimedia.org/wikipedia/en/6/68/Goblin_Poster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+                    class="card-img-top" alt="Goblin">
+
+                <div class="card-body">
+                    <h5 class="card-title">Goblin</h5>
+                    <p class="card-text">Genre: Fantasy, Romance</p>
+                    <p class="card-text">A magical story filled with mystery and unforgettable moments.</p>
+                    <span class="badge bg-danger">⭐ 9.2/10</span>
+                    <button class="btn btn-primary"
+                    data-bs-toggle="modal"
+                    data-bs-target="#dramaModal">
+                    View Details
+                    </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card drama-card h-100">
+
+                <img src="https://qqcdnpictest.mxplay.com/pic/2bc7216c04c55092932214856b99ee2d/en/16x9/640x360/test_pic1777810300573.jpg"
+                    class="card-img-top" alt="Start Up">
+
+                <div class="card-body">
+                    <h5 class="card-title">Start-Up</h5>
+                    <p class="card-text">Genre: Business, Romance</p>
+                    <p class="card-text">A story about dreams, ambition and young entrepreneurs.</p>
+                    <span class="badge bg-danger">⭐ 8.4/10</span>
+                    <button class="btn btn-primary"
+                     data-bs-toggle="modal"
+                     data-bs-target="#dramaModal">
+                     View Details
+                     </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card drama-card h-100">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi_x6n7hE7k_rkhmKRCkABgokHMVvCXoJOAJTZllEbng&s"
+                    class="card-img-top" alt="Lovely Runner">
+
+                <div class="card-body">
+                    <h5 class="card-title">Lovely Runner</h5>
+                    <p class="card-text">Genre: Romance, Fantasy</p>
+                    <p class="card-text">A sweet story about love, time travel and second chances.</p>
+                    <span class="badge bg-danger">⭐ 9.1/10</span>
+                    <button class="btn btn-primary"
+                     data-bs-toggle="modal"
+                     data-bs-target="#dramaModal">
+                     View Details
+                     </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card drama-card h-100">
+
+                <img src="https://resizing.flixster.com/h-GrUwi9MSBTDy6_gOB-Vdl7DHc=/fit-in/705x460/v2/https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p19515275_b_h8_aa.jpg"
+                    class="card-img-top" alt="Vincenzo">
+
+                <div class="card-body">
+                    <h5 class="card-title">Vincenzo</h5>
+                    <p class="card-text">Genre: Action, Comedy</p>
+                    <p class="card-text">An exciting story of justice, mystery and clever plans.</p>
+                    <span class="badge bg-danger">⭐ 8.9/10</span>
+                    <button class="btn btn-primary"
+                     data-bs-toggle="modal"
+                     data-bs-target="#dramaModal">
+                     View Details
+                     </button>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card drama-card h-100">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8-ET1S5w5mZ50miydt7GO3DQ56kYvGuBBTiRS0xU12l8B6cCPS0xrbWtK&s=10"
+                    class="card-img-top" alt="It's Okay to Not Be Okay">
+
+                <div class="card-body">
+                    <h5 class="card-title">It's Okay to Not Be Okay</h5>
+                    <p class="card-text">Genre: Romance, Drama</p>
+                    <p class="card-text">A touching story about healing, friendship and love.</p>
+                    <span class="badge bg-danger">⭐ 9.0/10</span>
+                    <button class="btn btn-primary"
+                     data-bs-toggle="modal"
+                     data-bs-target="#dramaModal">
+                     View Details
+                     </button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- Drama Modal -->
+<div class="modal fade" id="dramaModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Drama Details</h5>
+        <button type="button" class="btn-close"
+                data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <h4>Explore Korean Dramas</h4>
+        <p>Discover amazing Korean dramas, their stories,
+           genres and ratings on our website.</p>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary"
+                data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container text-center">
+
+        <h4>K-Drama World</h4>
+
+        <p>Your favorite place to explore Korean dramas.</p>
+
+        <p>© 2026 K-Drama World. All Rights Reserved.</p>
+
+    </div>
+</footer>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
